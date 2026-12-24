@@ -8,6 +8,12 @@ Mise à jour du 24 décembre 2026 · PointIt 2.0
 
 En mode boussole, PointIt utilise la position et l’orientation de l’iPhone pour calculer le cap, le trajet et le score. Le mode au doigt utilise une ville de départ et fonctionne sans autorisation de localisation. Sur un seul appareil, les autres personnes qui regardent l’écran peuvent voir les trajets.
 
+### Duel en ligne
+
+Game Center peut te mettre en relation avec une personne que tu ne connais pas. Vous visez au doigt depuis une ville commune. PointIt utilise les noms Nova et Orion et des identifiants temporaires pour échanger les réponses et l’état du duel. Il ne transmet ni ta position GPS ni le pseudo de tes salons privés à ton adversaire. Les informations de ton profil Game Center dépendent de tes réglages Apple.
+
+Atlas, l’IA de PointIt, joue sur ton appareil. Il adapte sa précision à tes résultats tactiles récents, sans envoyer ton historique à un service d’IA.
+
 ### Salons par code
 
 Les participants échangent un pseudo, un identifiant temporaire, les réponses, les jokers, les paris de points et l’état de la partie. La connexion utilise le réseau local ou Game Center. PointIt demande l’accès au réseau local pour trouver les autres appareils en Wi-Fi.
@@ -30,6 +36,12 @@ Updated December 24, 2026 · PointIt 2.0
 
 In compass mode, PointIt uses the iPhone’s location and heading to calculate routes and scores. Touch mode uses a starting city and works without location permission. Anyone looking at a shared phone can see the routes.
 
+### Online duels
+
+Game Center can match you with someone you do not know. Both players aim by touch from the same city. PointIt uses the names Nova and Orion and temporary identifiers to exchange answers and game state. It does not send your GPS location or private room nickname to your opponent. Your Apple settings control your Game Center profile information.
+
+Atlas, PointIt’s AI opponent, runs on your device. It adjusts its accuracy using recent touch results without sending your history to an AI service.
+
 ### Rooms
 
 Players exchange nicknames, temporary identifiers, answers, hints, point multipliers and game state over a local network or Game Center. Local network access is used to find nearby players over Wi-Fi.
@@ -51,6 +63,12 @@ Actualización del 24 de diciembre de 2026 · PointIt 2.0
 ### Ubicación y brújula
 
 En modo brújula, PointIt utiliza la ubicación y la orientación del iPhone para calcular los trayectos y la puntuación. El modo táctil usa una ciudad de salida y funciona sin permiso de ubicación. Quienes miren un teléfono compartido pueden ver los trayectos.
+
+### Duelo en línea
+
+Game Center puede emparejarte con una persona desconocida. Ambos apuntáis con el dedo desde la misma ciudad. PointIt usa los nombres Nova y Orion e identificadores temporales para intercambiar respuestas y el estado del duelo. No envía tu ubicación GPS ni tu apodo de salas privadas al rival. Tus ajustes de Apple controlan la información de tu perfil de Game Center.
+
+Atlas, la IA de PointIt, juega en tu dispositivo. Adapta su precisión a tus resultados táctiles recientes sin enviar tu historial a un servicio de IA.
 
 ### Salas con código
 
