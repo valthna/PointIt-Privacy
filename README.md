@@ -2,7 +2,7 @@
 
 ## Français
 
-Mise à jour du 24 décembre 2026 · PointIt 2.0
+Mise à jour du 25 décembre 2026 · PointIt 2.1
 
 ### Position et boussole
 
@@ -22,6 +22,22 @@ Les participants échangent un pseudo, un identifiant temporaire, les réponses,
 
 Partage le code uniquement avec des personnes de confiance et vérifie les pseudos. Quitter le salon arrête les prochains envois. Cela ne peut pas retirer les informations déjà reçues ni empêcher un participant de faire une capture.
 
+### Amis, Arène et Mondial
+
+Si tu demandes à voir tes amis, Game Center communique les profils accessibles avec ton autorisation. Les groupes que tu crées et les identifiants Game Center de leurs membres sont enregistrés sur cet iPhone. Game Center gère les invitations et les parties au tour par tour, avec les villes du catalogue et les caps joués. Dans l’Arène à distance, les iPhone échangent les pseudos, les réponses et les résultats via Game Center. L’hôte traite les réponses et les révèle au groupe à la fin de la manche. Ces modes n’envoient pas de position GPS.
+
+Dans le Mondial classé, PointIt associe à ton score Game Center cinq caps arrondis et, uniquement si tu le confirmes, un pays de ton choix. Ces données sont liées à ton profil et peuvent être lues avec ton score. La carte regroupe les caps par secteur sans y afficher les noms. L’entraînement reste sur ton iPhone.
+
+Le journal de découverte conserve des dates et des trajets entre villes du catalogue. Les compteurs de retour, de survol, de défi et de revanche restent sur cet appareil. Si tu ouvres une photo de ville, PointIt demande la vue de la destination à Plans d’Apple via Internet.
+
+### Défis, révisions et passeport
+
+Un défi entre amis utilise uniquement deux villes du catalogue. Si tu choisis la boussole, ta position sert uniquement à déterminer le nord géographique sur ton appareil. Elle ne fait pas partie du défi. Le lien et le QR code incluent un identifiant aléatoire et les caps joués. Toute personne qui reçoit un lien peut le transmettre et retrouver ces informations. PointIt garde jusqu’à 40 invitations et réponses sur l’appareil. La vidéo et la carte exportées sont créées sur l’iPhone. Le lien d’un salon privé contient son code, à réserver aux invités.
+
+La page d’ouverture est hébergée par GitHub Pages. Le code du défi se trouve dans le fragment de l’adresse. Les parties en direct permettent de partager des réactions prédéfinies. En duel public, les deux appareils échangent aussi leur cote. La ligue mensuelle garde sur l’appareil un bilan par adversaire à partir d’un identifiant Game Center transformé en empreinte.
+
+Les révisions et les statistiques sont calculées sur l’appareil. Si tu actives le passeport iCloud, les villes du catalogue découvertes, les meilleurs écarts, les jours joués et les totaux de progression sont synchronisés avec ton compte Apple. Tes coordonnées GPS et tes liens de défis restent hors de cette synchronisation. Désactiver cette option interrompt les échanges futurs et ne supprime pas les copies déjà conservées dans iCloud. Le rappel quotidien, facultatif, est une notification locale.
+
 ### Conservation et choix
 
 Le développeur ne dispose d’aucun serveur recueillant ces positions. Sur ton iPhone, PointIt conserve la progression, les réglages, le pseudo, les résultats et les trajets récents, qui peuvent inclure tes points de départ. Les trajets des autres joueurs servent à la partie en cours et ne sont pas ajoutés à ton historique personnel. Les scores et le nom du gagnant peuvent figurer dans le bilan.
@@ -30,7 +46,7 @@ Tu peux retirer l’accès à ta position ou au réseau local dans Réglages et 
 
 ## English
 
-Updated December 24, 2026 · PointIt 2.0
+Updated December 25, 2026 · PointIt 2.1
 
 ### Location and compass
 
@@ -50,6 +66,22 @@ Players exchange nicknames, temporary identifiers, answers, hints, point multipl
 
 Share your code only with people you trust and check the names in the room. Leaving stops future sharing. It cannot recall previously shared information or prevent others from taking screenshots.
 
+### Friends, Arena and World Cup
+
+When you request your friends list and grant access, Game Center provides the available profiles. Groups you create and their members’ Game Center identifiers are stored on this iPhone. Game Center handles invitations and turn-based matches, including catalog cities and headings. In remote Arena games, iPhones exchange display names, answers and results via Game Center. The host processes answers and reveals them to the group at the end of each round. These modes send no GPS location.
+
+In ranked World Cup play, PointIt attaches five rounded headings to your Game Center score and, only if you confirm, a country you choose. This data is linked to your profile and can be read with your score. The map groups headings by sector without displaying names. Practice stays on your iPhone.
+
+The discovery log stores dates and routes between catalog cities. Counts of return visits, flyovers, challenges and rematches stay on this device. When you open a city photo, PointIt requests a view of the destination from Apple Maps over the internet.
+
+### Challenges, reviews and passport
+
+Friend challenges always start and end at catalogue cities. If you choose the compass, your location is only used on your device to find true north. It is never included in the challenge. Links and QR codes carry a random identifier and the submitted headings. Anyone who receives a link can forward it and recover this information. PointIt keeps up to 40 invitations and replies on the device. Videos and cards are rendered locally. A private room link contains its code and should only be sent to invited players.
+
+GitHub Pages hosts the opening page. The challenge code is in the URL fragment. Live players can exchange preset reactions. In a public duel the phones exchange ratings. The monthly league keeps a local head-to-head record using a digest of the opponent’s Game Center identifier.
+
+Reviews and statistics are calculated on the device. If you enable iCloud passport, discovered catalogue cities, best errors, play days and progress totals sync with your Apple account. GPS coordinates and challenge links are excluded. Disabling sync stops future exchanges and does not delete copies already stored in iCloud. Daily reminders are optional local notifications.
+
 ### Storage and choices
 
 The developer does not run a server collecting these locations. PointIt stores your progress, settings, nickname, scores and recent routes on your phone. This can include your own starting positions. Other players’ routes are used during the current game and are not added to your personal route history. Scores and the winner’s name may appear in the summary.
@@ -58,7 +90,7 @@ You can revoke location or local network access in Settings and delete local dat
 
 ## Español
 
-Actualización del 24 de diciembre de 2026 · PointIt 2.0
+Actualizada el 25 de diciembre de 2026 · PointIt 2.1
 
 ### Ubicación y brújula
 
@@ -77,6 +109,22 @@ Los participantes intercambian apodos, identificadores temporales, respuestas, p
 **En salas con brújula se comparten tu ubicación exacta y tu rumbo.** Cada participante debe aceptarlo expresamente cuando se llena la sala. Al confirmar la respuesta, incluso de forma automática al agotarse el tiempo, se envía al anfitrión y después al grupo para los vuelos. El permiso incluye las revanchas en la misma sala. Un cambio de jugadores antes de empezar requiere aceptar de nuevo. Las salas táctiles no envían coordenadas GPS.
 
 Comparte el código solo con personas de confianza y comprueba los apodos. Salir detiene los envíos futuros. No permite retirar información ya recibida ni impedir capturas de pantalla.
+
+### Amigos, Arena y Mundial
+
+Cuando solicitas ver a tus amigos y autorizas el acceso, Game Center proporciona los perfiles disponibles. Los grupos que creas y los identificadores de Game Center de sus miembros se guardan en este iPhone. Game Center gestiona las invitaciones y las partidas por turnos, incluidas las ciudades del catálogo y los rumbos elegidos. En la Arena a distancia, los iPhone intercambian apodos, respuestas y resultados a través de Game Center. El anfitrión procesa las respuestas y las revela al grupo al final de la ronda. Estos modos no envían tu ubicación GPS.
+
+En el Mundial competitivo, PointIt asocia cinco rumbos redondeados a tu puntuación de Game Center y, solo si lo confirmas, un país que elijas. Estos datos están vinculados a tu perfil y pueden leerse junto con tu puntuación. El mapa agrupa los rumbos por sectores sin mostrar nombres. El entrenamiento se queda en tu iPhone.
+
+El diario de descubrimientos guarda fechas y trayectos entre ciudades del catálogo. Los contadores de visitas, sobrevuelos, retos y revanchas se quedan en este dispositivo. Cuando abres una foto de una ciudad, PointIt solicita una vista del destino a Mapas de Apple por Internet.
+
+### Retos, repasos y pasaporte
+
+Los retos entre amigos usan dos ciudades del catálogo. Si usas la brújula, tu ubicación solo se usa en el dispositivo para determinar el norte geográfico. No se incluye en el reto. El enlace y el código QR incluyen un identificador aleatorio y los rumbos elegidos. Quien reciba el enlace podrá reenviarlo y recuperar estos datos. PointIt guarda hasta 40 invitaciones y respuestas en el dispositivo. Los vídeos y las tarjetas se crean en el iPhone. El enlace de una sala privada incluye su código y solo debe compartirse con los invitados.
+
+GitHub Pages aloja la página de apertura. El código del reto se encuentra en el fragmento de la dirección. En directo se pueden enviar reacciones predefinidas. En duelos públicos, los teléfonos intercambian también sus puntuaciones de liga. La liga mensual guarda en el dispositivo el balance de cada rival con una huella de su identificador de Game Center.
+
+Los repasos y las estadísticas se calculan en el dispositivo. Si activas el pasaporte de iCloud, las ciudades descubiertas, los mejores resultados, los días jugados y los totales de progreso se sincronizan con tu cuenta de Apple. No se incluyen las coordenadas GPS ni los enlaces de retos. Desactivar la sincronización detiene los intercambios futuros sin eliminar las copias ya guardadas en iCloud. El recordatorio diario es una notificación local opcional.
 
 ### Almacenamiento y opciones
 
