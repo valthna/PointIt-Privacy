@@ -2,11 +2,13 @@
 
 ## Français
 
-Mise à jour du 25 décembre 2026 · PointIt 2.1
+Mise à jour du 28 décembre 2026 · PointIt 2.2
+
+Si tu joues encore sur la version 2.1, le mode au doigt utilise une ville de départ. Seuls les salons privés en mode boussole partagent alors la position exacte, après accord. À partir de la version 2.2, le partage dépend du choix du départ GPS.
 
 ### Position et boussole
 
-En mode boussole, PointIt utilise la position et l’orientation de l’iPhone pour calculer le cap, le trajet et le score. Le mode au doigt utilise une ville de départ et fonctionne sans autorisation de localisation. Sur un seul appareil, les autres personnes qui regardent l’écran peuvent voir les trajets.
+Dans les parties à départ libre, tu peux partir de ta position ou choisir une ville, puis viser au doigt ou à la boussole. PointIt utilise ta position pour un départ GPS. Depuis une ville, le jeu peut utiliser le nord magnétique sans demander tes coordonnées. Sur un seul appareil, les autres personnes qui regardent l’écran peuvent voir les trajets.
 
 ### Duel en ligne
 
@@ -18,7 +20,7 @@ Atlas, l’IA de PointIt, joue sur ton appareil. Il adapte sa précision à tes 
 
 Les participants échangent un pseudo, un identifiant temporaire, les réponses, les jokers, les paris de points et l’état de la partie. La connexion utilise le réseau local ou Game Center. PointIt demande l’accès au réseau local pour trouver les autres appareils en Wi-Fi.
 
-**En salon boussole, ta position exacte est transmise avec ton cap.** Le jeu demande l’accord individuel de chaque joueur une fois le groupe complet. À chaque validation, manuelle ou automatique à la fin du chrono, l’hôte reçoit la réponse, puis la transmet au groupe pour les survols. Cet accord couvre les revanches dans le même salon. Un changement de participants avant le départ impose un nouvel accord. En salon au doigt, aucune position GPS n’est transmise.
+**En salon privé avec départs GPS, ta position exacte est transmise avec ton cap, même au doigt.** Le jeu demande l’accord individuel de chaque joueur une fois le groupe complet. À chaque validation, manuelle ou automatique à la fin du chrono, l’hôte reçoit la réponse, puis la transmet au groupe pour les survols. Cet accord couvre les revanches dans le même salon. Un changement de participants avant le départ impose un nouvel accord. En salon avec ville commune, aucune position GPS n’est transmise.
 
 Partage le code uniquement avec des personnes de confiance et vérifie les pseudos. Quitter le salon arrête les prochains envois. Cela ne peut pas retirer les informations déjà reçues ni empêcher un participant de faire une capture.
 
@@ -46,11 +48,13 @@ Tu peux retirer l’accès à ta position ou au réseau local dans Réglages et 
 
 ## English
 
-Updated December 25, 2026 · PointIt 2.1
+Updated December 28, 2026 · PointIt 2.2
+
+If you still use version 2.1, touch mode starts from a city. Only private compass rooms share precise locations, with consent. Starting in version 2.2, sharing depends on whether the room uses GPS starting points.
 
 ### Location and compass
 
-In compass mode, PointIt uses the iPhone’s location and heading to calculate routes and scores. Touch mode uses a starting city and works without location permission. Anyone looking at a shared phone can see the routes.
+In games with a choice of starting point, choose your location or a city and aim by touch or compass. PointIt uses your location for GPS starts. From a city, the game can use magnetic north without requesting your coordinates. Anyone looking at a shared phone can see the routes.
 
 ### Online duels
 
@@ -62,7 +66,7 @@ Atlas, PointIt’s AI opponent, runs on your device. It adjusts its accuracy usi
 
 Players exchange nicknames, temporary identifiers, answers, hints, point multipliers and game state over a local network or Game Center. Local network access is used to find nearby players over Wi-Fi.
 
-**Compass rooms share your precise location and heading.** Each player must explicitly agree after the room fills. When an answer is submitted, including automatically when time runs out, it goes to the host and then to the group for the flyovers. Consent includes rematches in that room. A lineup change before play requires new consent. Touch rooms never transmit GPS coordinates.
+**Private rooms with GPS starts share your precise location and heading, even when aiming by touch.** Each player must explicitly agree after the room fills. When an answer is submitted, including automatically when time runs out, it goes to the host and then to the group for the flyovers. Consent includes rematches in that room. A lineup change before play requires new consent. Rooms with a shared starting city never transmit GPS coordinates.
 
 Share your code only with people you trust and check the names in the room. Leaving stops future sharing. It cannot recall previously shared information or prevent others from taking screenshots.
 
@@ -90,11 +94,13 @@ You can revoke location or local network access in Settings and delete local dat
 
 ## Español
 
-Actualizada el 25 de diciembre de 2026 · PointIt 2.1
+Actualizada el 28 de diciembre de 2026 · PointIt 2.2
+
+Si aún juegas con la versión 2.1, el modo táctil parte de una ciudad. Solo las salas privadas con brújula comparten la ubicación exacta, previo consentimiento. A partir de la versión 2.2, el envío de la ubicación depende de si la sala usa el GPS para fijar el punto de partida.
 
 ### Ubicación y brújula
 
-En modo brújula, PointIt utiliza la ubicación y la orientación del iPhone para calcular los trayectos y la puntuación. El modo táctil usa una ciudad de salida y funciona sin permiso de ubicación. Quienes miren un teléfono compartido pueden ver los trayectos.
+En las partidas con salida libre, puedes salir desde tu ubicación o una ciudad y apuntar con el dedo o la brújula. PointIt usa tu ubicación para las salidas por GPS. Desde una ciudad, el juego puede usar el norte magnético sin pedir tus coordenadas. Quienes miren un teléfono compartido pueden ver los trayectos.
 
 ### Duelo en línea
 
@@ -106,7 +112,7 @@ Atlas, la IA de PointIt, juega en tu dispositivo. Adapta su precisión a tus res
 
 Los participantes intercambian apodos, identificadores temporales, respuestas, pistas, multiplicadores de puntos y el estado de la partida por red local o Game Center. El acceso a la red local permite encontrar otros dispositivos por wifi.
 
-**En salas con brújula se comparten tu ubicación exacta y tu rumbo.** Cada participante debe aceptarlo expresamente cuando se llena la sala. Al confirmar la respuesta, incluso de forma automática al agotarse el tiempo, se envía al anfitrión y después al grupo para los vuelos. El permiso incluye las revanchas en la misma sala. Un cambio de jugadores antes de empezar requiere aceptar de nuevo. Las salas táctiles no envían coordenadas GPS.
+**En las salas privadas con salida por GPS se comparten tu ubicación exacta y tu rumbo, incluso al apuntar con el dedo.** Cada participante debe aceptarlo expresamente cuando se llena la sala. Al confirmar la respuesta, incluso de forma automática al agotarse el tiempo, se envía al anfitrión y después al grupo para los vuelos. El permiso incluye las revanchas en la misma sala. Un cambio de jugadores antes de empezar requiere aceptar de nuevo. Las salas con una ciudad de salida común no envían coordenadas GPS.
 
 Comparte el código solo con personas de confianza y comprueba los apodos. Salir detiene los envíos futuros. No permite retirar información ya recibida ni impedir capturas de pantalla.
 
